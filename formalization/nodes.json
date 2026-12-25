@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:5:s1",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/LaoTransversalUniformMinor.lean"
+      },
+      "lineage": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lao-2026-transversal-uniform-minor-question-7-0-2",
+      "scope": "in_scope",
+      "statement": "In a finite bipartite graph $G$ with left side $L$ and neighborhood map $N$,\na four-set $X\\subseteq L$ supports a $U_{2,4}$ minor of its transversal\nmatroid $T(G)$ exactly when some\n$C\\subseteq L\\setminus X$ satisfies\n\\[\n  |N(C\\cup X)|=|C|+2,\\qquad\n  C\\cup P\\ \\text{matches onto } N(C\\cup X)\n  \\quad\\text{for every pair }P\\subset X.\n\\]\nThe matching may depend on $P$, but $C$ is fixed. Thus $T(G)$ contains a $U_{2,4}$ minor\nexactly when such $X,C$ exist.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Contraction sets for uniform minors and Lao’s question on U₂,₄",
+      "toolchain": null,
+      "version": 5,
+      "work": "lao-2026-transversal-uniform-minor-question-7-0-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:5:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/LaoTransversalUniformMinor.lean"
+      },
+      "lineage": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lao-2026-transversal-uniform-minor-question-7-0-2",
+      "scope": "in_scope",
+      "statement": "Let $M=T(G)$ for a finite bipartite graph with left side $L$, right\nside $R$, neighborhood map $N$ and matching rank $\\rho$. For disjoint\n$K,X\\subseteq L$ with $K$ independent, put $S=K\\cup X$ and $Q=(M/K)|X$.\nLet $Z$ be the noncoloops of $M|S$, and set\n\\[\n A=K\\cap Z,\\qquad Y=X\\cap Z,\\qquad q=\\rho(K\\cup Y)-|K|.\n\\]\nChoose a maximum matching $F$ on $S$ into $R$ covering $K$.\nVertices of $R$ may remain unmatched. Call $T\\subseteq S$ closed under\n$F$ if every vertex of $N(T)$ has its $F$-mate in $T$.\n\nAlternating search from the unmatched elements of $S$ finds exactly $Z$\non the left. The subsets $C\\subseteq K$ with $(M/C)|X=Q$ are exactly\nthose containing $A$. Among them, the sets satisfying\n\\begin{equation}\n |N(C\\cup Y)|=|C|+q\n\\end{equation}\nare precisely the $C\\subseteq K$ for which $C\\cup Y$ is closed under\nthe matching. They include $A$ and are closed under union and intersection.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Contraction sets for uniform minors and Lao’s question on U₂,₄",
+      "toolchain": null,
+      "version": 5,
+      "work": "lao-2026-transversal-uniform-minor-question-7-0-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:5:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/LaoTransversalUniformMinor.lean"
+      },
+      "lineage": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lao-2026-transversal-uniform-minor-question-7-0-2",
+      "scope": "in_scope",
+      "statement": "Let $G$ be a finite bipartite graph with left side $L$ and neighborhood\nmap $N$. For $X\\subseteq L$ of size $n$ and $0\\le r<n$, the transversal\nmatroid $M=T(G)$ has a $U_{r,n}$ minor on $X$ exactly\nwhen there is a $C\\subseteq L\\setminus X$ such that\n\\[\n |N(C\\cup X)|=|C|+r,\\qquad C\\cup P\\text{ matches onto }N(C\\cup X)\n \\quad(P\\subseteq X,\\ |P|=r).\n\\]\nIf $K\\subseteq L\\setminus X$ is independent and $(M/K)|X=U_{r,n}$,\nthe count alone characterizes the witnesses $C\\subseteq K$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Contraction sets for uniform minors and Lao’s question on U₂,₄",
+      "toolchain": null,
+      "version": 5,
+      "work": "lao-2026-transversal-uniform-minor-question-7-0-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:5:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/LaoTransversalUniformMinor.lean"
+      },
+      "lineage": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lao-2026-transversal-uniform-minor-question-7-0-2",
+      "scope": "in_scope",
+      "statement": "In a finite bipartite graph $G$, a nonempty left set $W$ is a circuit\nof $T(G)$ exactly when the graph $G[W,N(W)]$ on $W$ and all its\nneighbors contains a spanning tree in which every right vertex has degree two.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Contraction sets for uniform minors and Lao’s question on U₂,₄",
+      "toolchain": null,
+      "version": 5,
+      "work": "lao-2026-transversal-uniform-minor-question-7-0-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:5:s5",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/LaoTransversalUniformMinor.lean"
+      },
+      "lineage": "collected:lao-2026-transversal-uniform-minor-question-7-0-2:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lao-2026-transversal-uniform-minor-question-7-0-2",
+      "scope": "in_scope",
+      "statement": "Let $H$ be a spanning subgraph of a finite bipartite graph $G$.\nWrite $\\rho_H$ for matching rank in $H$ and $S_b$ for the left\nnonneighbors of a right vertex $b$ in $H$. Then $T(H)=T(G)$ exactly\nwhen each removed edge $xb$ with left endpoint $x$ satisfies\n\\[\n  \\rho_H(S_b)=\\rho_H(S_b\\setminus\\{x\\})+1.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Contraction sets for uniform minors and Lao’s question on U₂,₄",
+      "toolchain": null,
+      "version": 5,
+      "work": "lao-2026-transversal-uniform-minor-question-7-0-2"
+    }
+  ]
+}

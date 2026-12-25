@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 76072,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "8929e59b73c9405d8cb535df6afa770ad213638bc306d291e3e9199f17a45fb4",
+      "sha256": "8929e59b73c9405d8cb535df6afa770ad213638bc306d291e3e9199f17a45fb4"
+    },
+    "source": {
+      "bytes": 10771,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "89bf8f8716b6ea02c92893d840a1db562dd7d6fb3259255ca07f49537c91ec68",
+      "sha256": "89bf8f8716b6ea02c92893d840a1db562dd7d6fb3259255ca07f49537c91ec68"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Brualdi and Mason’s neighborhood theorem (1972, Theorem 3.4) yields a matching criterion for Hin Lon Lao’s Question 7.0.2 (arXiv:2611.02586v1, p. 104). In a finite bipartite graph, four left vertices X support a U₂,₄ minor of the transversal matroid exactly when some disjoint left set C satisfies both conditions. The full neighborhood N(C ∪ X) has size |C| + 2, and for each of the six pairs P in X, a matching maps C ∪ P onto N(C ∪ X). Within a fixed contraction basis, one maximum matching identifies all subsets preserving a given minor and those attaining the neighborhood bound.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 5,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/LaoTransversalUniformMinor.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 76072,
+      "sha256": "8929e59b73c9405d8cb535df6afa770ad213638bc306d291e3e9199f17a45fb4",
+      "url": "/api/v1/collected-papers/lao-2026-transversal-uniform-minor-question-7-0-2/files/pdf?version=5"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T22:53:16.410212821Z",
+    "record": "lao-2026-transversal-uniform-minor-question-7-0-2",
+    "repository_name": "10.5281-zenodo.25616084-contraction-sets-for-uniform-minors-and-lao-s-question-on-u2-4",
+    "source": {
+      "bytes": 10771,
+      "sha256": "89bf8f8716b6ea02c92893d840a1db562dd7d6fb3259255ca07f49537c91ec68",
+      "url": "/api/v1/collected-papers/lao-2026-transversal-uniform-minor-question-7-0-2/files/source?version=5"
+    },
+    "title": "Contraction sets for uniform minors and Lao’s question on U₂,₄",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T22:53:16.410212821Z",
+        "revision": "5",
+        "version": 5,
+        "version_label": null
+      }
+    ],
+    "work": "lao-2026-transversal-uniform-minor-question-7-0-2"
+  }
+}

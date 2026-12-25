@@ -1,0 +1,361 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Contraction sets for uniform minors and Lao's question on U(2,4)},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Transversal matroids; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Contraction sets for uniform minors\\
+and Lao's question on $U_{2,4}$}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{24 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Brualdi and Mason's neighborhood theorem (1972, Theorem~3.4) yields
+a matching criterion for Hin Lon Lao's Question 7.0.2 (arXiv:2611.02586v1,
+p.~104). In a finite bipartite graph, four left vertices $X$ support
+a $U_{2,4}$ minor of the transversal matroid exactly when some disjoint
+left set $C$ satisfies both conditions. The full neighborhood $N(C\cup X)$
+has size $|C|+2$, and for each of the six pairs $P$ in $X$, a matching
+maps $C\cup P$ onto $N(C\cup X)$. Within a fixed contraction basis, one
+maximum matching identifies all subsets preserving a given minor and
+those attaining the neighborhood bound.
+\end{abstract}
+
+\section{One contraction set for all six pairs}
+
+Lao \cite[Question 7.0.2, p.~104]{lao} asks
+\begin{quote}
+Can we find a necessary and sufficient condition for a bipartite graph $G$
+such that $T(G)$ contains $U_{2,4}$ as a minor?
+\end{quote}
+For each candidate contraction set we test six matchings against one full neighborhood. Although $K_{4,4}$ contains $K_{4,2}$,
+its transversal matroid is free, as is every minor
+\cite[proof of Proposition 4.1.10, p.~39]{lao}. In $K_{5,3}$ any four
+left vertices have three neighbors, yet contracting the fifth gives $U_{2,4}$.
+
+Let $L=G_N$ and $R=G_M$ be the sides of Lao's finite pointed bipartite
+graph $G$ \cite[\S2.2.1, pp.~13--14]{lao}. The transversal matroid $M=T(G)$
+on $L$ includes isolated vertices as loops. Its independent sets are exactly those matchable into
+$R$. Write $\rho(S)$ for the maximum number of vertices of $S\subseteq L$
+that can be matched and $N(S)$ for the union of the neighborhoods of all vertices in $S$.
+A matching onto a set is a bijection along edges. In $U_{r,n}$ the independent
+sets are all subsets of size at most $r$ of an $n$-element set.
+A minor on $X$ has surviving ground set $X$.
+
+\begin{corollary}\label{six}
+In a finite bipartite graph $G$ with left side $L$ and neighborhood map $N$,
+a four-set $X\subseteq L$ supports a $U_{2,4}$ minor of its transversal
+matroid $T(G)$ exactly when some
+$C\subseteq L\setminus X$ satisfies
+\[
+  |N(C\cup X)|=|C|+2,\qquad
+  C\cup P\ \text{matches onto } N(C\cup X)
+  \quad\text{for every pair }P\subset X.
+\]
+The matching may depend on $P$, but $C$ is fixed. Thus $T(G)$ contains a $U_{2,4}$ minor
+exactly when such $X,C$ exist.
+\end{corollary}
+
+This follows from Corollary~\ref{uniform} with $r=2$, $n=4$. Enumerate
+disjoint $X,C$ and test six matchings per candidate satisfying the count.
+By Welsh's criterion \cite[p.~169]{welsh}, quoted by Lao
+\cite[Theorem 4.1.13, p.~40]{lao}, $M$ has such a minor exactly when
+some flat of corank two lies in at least four hyperplanes.
+Freij-Hollanti et al.\ \cite[Theorem 9, p.~10]{flat} use cyclic flats
+to test uniformity after restricting to a dependent full-rank set and
+contracting an independent set of smaller rank. Here the test uses the given graph.
+
+\newpage
+\section{Which contractions can we keep?}
+
+A circuit is a minimal dependent set and a coloop
+belongs to every basis \cite[\S2.1, pp.~9--10, and \S2.2, p.~10]{lao}.
+Any minor on $X$ has the form $(M/D)|X$ for some $D\subseteq L\setminus X$
+\cite[\S2.2, pp.~11--12]{lao}. A basis $K$ of $D$ spans $D$, so
+$\rho(D\cup J)-\rho(D)=\rho(K\cup J)-|K|$ for every $J\subseteq X$.
+Thus contracting $K$ instead gives the same minor on $X$.
+
+\begin{theorem}\label{main}
+Let $M=T(G)$ for a finite bipartite graph with left side $L$, right
+side $R$, neighborhood map $N$ and matching rank $\rho$. For disjoint
+$K,X\subseteq L$ with $K$ independent, put $S=K\cup X$ and $Q=(M/K)|X$.
+Let $Z$ be the noncoloops of $M|S$, and set
+\[
+ A=K\cap Z,\qquad Y=X\cap Z,\qquad q=\rho(K\cup Y)-|K|.
+\]
+Choose a maximum matching $F$ on $S$ into $R$ covering $K$.
+Vertices of $R$ may remain unmatched. Call $T\subseteq S$ closed under
+$F$ if every vertex of $N(T)$ has its $F$-mate in $T$.
+
+Alternating search from the unmatched elements of $S$ finds exactly $Z$
+on the left. The subsets $C\subseteq K$ with $(M/C)|X=Q$ are exactly
+those containing $A$. Among them, the sets satisfying
+\begin{equation}\label{tight}
+ |N(C\cup Y)|=|C|+q
+\end{equation}
+are precisely the $C\subseteq K$ for which $C\cup Y$ is closed under
+the matching. They include $A$ and are closed under union and intersection.
+\end{theorem}
+
+\begin{proof}
+Extending $K$ to a basis of $S$ gives such a matching.
+Follow unmatched edges to the right and matched edges back. Write $T$
+for the reached left set. Every neighbor of $T$ is reached, since a
+matched edge at a reached left vertex led to it. No reached right vertex
+is free, by augmentation along a shortest path. Hence $T$ is closed
+under the matching. Reversing a path to a reached left vertex leaves it
+unmatched without changing the size, so $T\subseteq Z$. Conversely,
+$F$ matches $|N(T)|$ elements of $T$ and every element of $S\setminus T$.
+These are upper bounds on both counts, so every maximum matching covers
+$S\setminus T$. Thus $T=Z$. This is the least maximum-deficiency set in
+the alternating-search proof of K\H{o}nig's theorem
+\cite[\S1.1, Theorem 1.2 and following discussion, p.~2]{frank}.
+Indeed, $|T|-|N(T)|=|S|-\rho(S)$. For any $T'\subseteq S$, the deficiency
+$|T'|-|N(T')|$ is at most the number of unmatched vertices in $T'$.
+To attain $|S|-\rho(S)$, the set must contain all roots and be closed under $F$.
+
+For $A\subseteq C\subseteq K$, every element of $K\setminus C$ is a
+coloop on $S$. Each adds one to the rank of any subset of $S$ missing it,
+since a basis of that subset extends to a basis of $S$ containing the coloop.
+Thus $\rho(K\cup J)-|K|=\rho(C\cup J)-|C|$ for every $J\subseteq X$.
+Conversely, equality for $J=X$ gives $\rho(S)=\rho(C\cup X)+|K\setminus C|$,
+so every basis of $S$ contains $K\setminus C$. Hence $A\subseteq C$.
+
+Since $F$ covers $K$ and the coloops $X\setminus Y$, every unmatched
+left vertex of $S$ lies in $Y$. Deleting those coloops lowers the rank by
+$|X\setminus Y|$, so $F$ covers exactly $q$ vertices of $Y$.
+For any $C\subseteq K$, the $|C|+q$ images of $C\cup Y$ exhaust its
+neighborhood exactly when \eqref{tight} holds. Then $C\cup Y$ is closed
+under the matching and contains every search root, hence all of $Z$.
+Thus $C$ contains $A$, and $A$ works since $A\cup Y=Z$. Closure under mates is
+preserved by unions and intersections, proving the last assertion.
+\end{proof}
+
+\newpage
+\section{Uniform minors}
+
+\begin{corollary}\label{uniform}
+Let $G$ be a finite bipartite graph with left side $L$ and neighborhood
+map $N$. For $X\subseteq L$ of size $n$ and $0\le r<n$, the transversal
+matroid $M=T(G)$ has a $U_{r,n}$ minor on $X$ exactly
+when there is a $C\subseteq L\setminus X$ such that
+\[
+ |N(C\cup X)|=|C|+r,\qquad C\cup P\text{ matches onto }N(C\cup X)
+ \quad(P\subseteq X,\ |P|=r).
+\]
+If $K\subseteq L\setminus X$ is independent and $(M/K)|X=U_{r,n}$,
+the count alone characterizes the witnesses $C\subseteq K$.
+\end{corollary}
+
+\begin{proof}
+Given a witness, $C$ is independent and every subset of $X$ of size at
+most $r$ extends to an $r$-set. Thus it remains independent after
+contracting $C$. Any larger set together with $C$ outnumbers its neighbors.
+Conversely, take an independent $K$ giving $Q=(M/K)|X=U_{r,n}$
+and use the notation of Theorem~\ref{main}. Every $K\cup P$ in the statement is
+a basis of $S$, and each vertex of $X$ is omitted by some such basis.
+Thus $Y=X$ and $q=r$. For every $C\subseteq K$ satisfying \eqref{tight}, the
+matching for $K\cup P$ restricts to one for $C\cup P$ that fills the
+neighborhood by counting. Theorem~\ref{main} supplies at least $C=A$.
+\end{proof}
+
+Brualdi and Mason \cite[Theorem 3.4, pp.~605--606]{bm} give both the
+count and the bijections at $A$. Indeed, removing the coloops
+$K\setminus A$ from $S$ leaves $Z=A\cup X$. Every noncoloop can still
+be omitted from a basis, so $M|Z$ is coloop-free. Each $A\cup P$ is a
+basis of $M|Z$, obtained by removing these same coloops from $K\cup P$.
+By their theorem, every such basis matches onto all of $N(Z)$.
+The condition on mates identifies the larger witnesses.
+
+For $U_{2,4}$ the six bases $K\cup P$ also occur in the abstract description
+of embedded minors by Baker and Lorscheid \cite[Example 1.6, p.~14]{baker},
+applied to $M|S$. Passing from $K$ to $A$ ensures that the matchings
+exhaust the full neighborhood in the given graph.
+
+\begin{example}
+Take four left vertices $X$ and one more vertex $u$, each adjacent to
+exactly $a,b,c$ on the right. Add a left vertex $v$ adjacent to $c,d,e$.
+Contracting $K=\{u,v\}$ gives $U_{2,4}$ on $X$. Match $v$ to $d$ and
+$u$ and any pair to $a,b,c$. No triple can join $u$ there. The search
+from the other two vertices of $X$ reaches $u$ but cannot reach $v$.
+Thus $\{u\}$ is the least witness inside $K$, whereas $K$ itself has
+five neighbors together with $X$, one too many.
+\end{example}
+
+For $r=0$ the sole choice of $P$ is empty. For $r=n$ the correct test
+is simply matchability of $X$, since contraction cannot increase its rank.
+A single left vertex with two neighbors illustrates why the neighborhood equality need
+not hold in that case when it is the entire left side.
+
+
+The least witness can depend on the contraction set. Take $K_{6,3}$ and
+fix four survivors. Either remaining singleton is a witness and their
+intersection is not. Contracting both vertices leaves rank one.
+
+\newpage
+\section{Circuits, removable edges and dual hyperplanes}
+
+Let $W$ be a nonempty left set. For Lao's Question 7.0.3 \cite[pp.~104--105]{lao}, apply Postnikov's
+dragon marriage equivalence \cite[Proposition 5.4(2)--(3), p.~11]{postnikov}
+to the sets $J_b=\{w\in W:wb\in E(G)\}$ for $b\in N(W)$.
+When $|N(W)|=|W|-1$, distinct representatives avoiding any prescribed
+$w\in W$ exist exactly when one pair from each $J_b$ forms a tree on $W$.
+Subdivide each edge by its index $b$. Panina and \v{Z}ivaljevi\'c
+\cite[Proposition 1.2, pp.~4--5]{pan} give an inductive proof.
+We use alternating search.
+
+\begin{corollary}
+In a finite bipartite graph $G$, a nonempty left set $W$ is a circuit
+of $T(G)$ exactly when the graph $G[W,N(W)]$ on $W$ and all its
+neighbors contains a spanning tree in which every right vertex has degree two.
+\end{corollary}
+\begin{proof}
+A circuit has rank $|W|-1$ and no coloops. Match all but one vertex
+of $W$ and run the search of Theorem~\ref{main} with $S=W$.
+It reaches all of $W$ and all neighbors. Keep the first edge reaching
+each right vertex and the matched edge back to its mate. Each mate
+is new since only its matching edge can reach it. These edges form the
+required tree, including the one-vertex case. Conversely, suppressing
+the right vertices gives a tree on $W$ with $|W|-1$ edges, so $W$ is
+dependent. Root it at any omitted vertex and match every other vertex
+to the subdivision point on its parent edge. This gives minimal dependence.
+\end{proof}
+Thus a circuit satisfies $|N(W)|=|W|-1$ \cite[Proposition 5.4.2]{lao}
+and each one-vertex deletion matches onto $N(W)$. These conditions also
+suffice by minimal dependence. Under this count, if $M|W$ has no coloops,
+then $\rho(W)=|N(W)|$ by Brualdi and Mason \cite[Theorem 3.4]{bm}
+or Bonin \cite[Corollary 2.7]{bonin}. Each deletion leaves a basis
+\cite[Corollary 6.2.2]{lao}. In an acyclic presentation the tree exhausts
+the induced graph. Compare Lao's description by plantings
+\cite[Theorem 6.2.9, p.~91]{lao}.
+
+For Question 7.0.4 \cite[p.~105]{lao}, Bonin \cite[Lemma 2.6, p.~3]{lattice}
+credits Bondy and Welsh \cite{bondy} for the single-edge coloop criterion,
+which Bonin discusses for presentations with as many sets as the rank.
+See also Bonin's notes \cite[Lemma 3.2 and Exercise 3.6, pp.~11--12]{bonin}.
+For simultaneous deletions we use the circuit argument of Afzali Borujeni,
+Law and M\"uller \cite[Lemma 3.16, pp.~23--24]{afzali}. These authors assume
+that a matching covers the right side \cite[\S1.3, p.~7]{afzali}.
+The argument below works for arbitrary finite presentations.
+
+\begin{proposition}
+Let $H$ be a spanning subgraph of a finite bipartite graph $G$.
+Write $\rho_H$ for matching rank in $H$ and $S_b$ for the left
+nonneighbors of a right vertex $b$ in $H$. Then $T(H)=T(G)$ exactly
+when each removed edge $xb$ with left endpoint $x$ satisfies
+\[
+  \rho_H(S_b)=\rho_H(S_b\setminus\{x\})+1.
+\]
+\end{proposition}
+
+\begin{proof}
+The two ranks differ by at most one. If they are equal, match a basis of
+$S_b$ avoiding $x$ in $H$.
+Adding $xb$ in $G$ increases the rank on $S_b$. Conversely, if the
+matroids differ, some independent set of $T(G)$ contains a circuit $Y$
+of $T(H)$. Its matching in $G$ must use an edge $xb$ leaving $Y$ for
+a vertex outside $N_H(Y)$, since that neighborhood has size $|Y|-1$.
+Then $Y\subseteq S_b$. Extend $Y\setminus\{x\}$ to a basis of $S_b$
+in $T(H)$. It must avoid $x$, so the ranks are equal for this removed edge.
+\end{proof}
+
+Deleting the left set $N_H(b)$ from $T(H)$ leaves the restriction to $S_b$.
+The test asks whether $x$ is a coloop there. Use $H$ after all deletions. A single left
+vertex with two neighbors can lose either edge separately, but losing
+both makes it a loop.
+
+For Question 7.0.5 \cite[p.~105]{lao}, dual hyperplanes are circuit
+complements. For circuits with union $W$, these hyperplanes meet in
+$L\setminus W$, of dual rank $|L\setminus W|-\rho(L)+\rho(W)$.
+Indeed, dual bases complement bases of $M$ \cite[Theorem 2.2.1]{lao},
+and extending a basis of $W$ minimizes the number of basis elements
+outside $W$. Since $M|W$ has no coloops, $\rho(W)=|N(W)|$
+\cite[Theorem 3.4]{bm}. Thus the dual corank is $|W|-|N(W)|$.
+
+\section{Sampling and verification}
+\paragraph{Random generation.}
+In Lao's Question 7.0.1 \cite[p.~104]{lao}, take freedom to mean that
+every matroid of the given rank containing the prescribed bases can occur.
+Van der Pol \cite[pp.~5--6, n.~2]{pol} discusses choosing random set
+families and testing basis exchange. Here we fix the rank $r$ and require
+a nonempty family of prescribed $r$-sets on a finite ground set.
+In each fresh independent trial, include those sets and choose each other
+$r$-set independently with probability $1/2$. Accept the first family
+satisfying basis exchange. All completions are equiprobable and the full
+family passes, so acceptance is almost sure and uniform over admissible
+families. For required pairs $12,34$ on four points we can obtain all
+pairs except $13$ by making $1,3$ parallel. Forced exchange in Lao's
+Example 3.1.3 (p.~22) gives all six. Rejection can be costly.
+
+\paragraph{Scope of verification.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/LaoTransversalUniformMinor.lean}{Lean theorem
+\texttt{has\_uniform24\_minor\_iff}} proves the fixed-set
+equivalence in Corollary~\ref{six} for finite sides and a four-set $X$,
+with relabeling to \texttt{uniform24} on \mbox{\texttt{Fin 4}}. Quantifying
+over $X$ answers Lao's question. Theorem~\ref{main}, Corollaries 3 and 5,
+Proposition~6, the dual rank formula and the sampling argument have
+written proofs. The accompanying \texttt{check.py} compares uniform
+minor, contraction and edge deletion criteria with matching ranks
+on small labeled graphs.
+
+\begin{thebibliography}{99}
+\small\raggedright
+\setlength{\itemsep}{2pt}
+\bibitem{bonin} J. E. Bonin, \emph{An Introduction to Transversal Matroids},
+\href{https://bpb-us-e1.wpmucdn.com/blogs.gwu.edu/dist/3/152/files/2016/04/TransversalNotes-2ltphpb.pdf}{lecture notes}, 27 October 2010.
+\bibitem{bm} R. A. Brualdi and J. H. Mason, \emph{Transversal matroids
+and Hall's theorem}, Pacific J. Math. 41 (1972), 601--613.
+\href{https://doi.org/10.2140/pjm.1972.41.601}{doi:10.2140/pjm.1972.41.601}.
+\bibitem{frank} A. Frank, \emph{On Kuhn's Hungarian Method -- A tribute
+from Hungary}, \href{https://egres.elte.hu/tr/egres-04-14.pdf}{EGRES TR-2004-14}, 2004.
+\bibitem{flat} R. Freij-Hollanti, M. Grezet, C. Hollanti and T. Westerb\"ack,
+\emph{Cyclic flats of binary matroids},
+\href{https://arxiv.org/abs/1906.10936v1}{arXiv:1906.10936v1}, 2019.
+\bibitem{lao} H. L. Lao, \emph{Dynamics of Transversal Matroids},
+PhD dissertation, York University, May 2026.
+\href{https://arxiv.org/abs/2611.02586v1}{arXiv:2611.02586v1}.
+\bibitem{postnikov} A. Postnikov, \emph{Permutohedra, associahedra, and beyond},
+\href{https://arxiv.org/abs/math/0507163v1}{arXiv:math/0507163v1}, 2005.
+\bibitem{bondy} J. A. Bondy and D. J. A. Welsh, \emph{Some results on
+transversal matroids and constructions for identically self-dual matroids},
+Quart. J. Math. 22 (1971), 435--451.
+\href{https://doi.org/10.1093/qmath/22.3.435}{doi:10.1093/qmath/22.3.435}.
+\bibitem{lattice} J. E. Bonin, \emph{Lattices related to extensions of
+presentations of transversal matroids},
+\href{https://arxiv.org/abs/1508.00870v1}{arXiv:1508.00870v1}, 2015.
+\bibitem{pan} G. Panina and R. \v{Z}ivaljevi\'c,
+\emph{Envy-free division in the presence of a dragon},
+\href{https://arxiv.org/abs/2112.12969v2}{arXiv:2112.12969v2}, 2022.
+\bibitem{afzali} S. H. Afzali Borujeni, H. F. Law and M. M\"uller,
+\emph{Infinite Gammoids: Minors and Duality},
+\href{https://arxiv.org/abs/1411.2277v1}{arXiv:1411.2277v1}, 2014.
+\bibitem{welsh} D. J. A. Welsh, \emph{Matroid Theory}, Academic Press, 1976.
+ISBN 0-12-744050-X.
+\bibitem{baker} M. Baker and O. Lorscheid, \emph{Foundations of matroids I: Matroids without large uniform minors},
+\href{https://arxiv.org/abs/2008.00014v1}{arXiv:2008.00014v1}, 2020.
+\bibitem{pol} J. G. van der Pol, \emph{Large matroids: enumeration and typical properties},
+\href{https://pure.tue.nl/ws/files/75493302/20170920_Pol.pdf}{PhD thesis},
+Technische Universiteit Eindhoven, 2017.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
